@@ -1,0 +1,28 @@
+"""Corporate procurement policy knowledge base (the documents indexed by the RAG store)."""
+
+POLICY_CHUNKS = [
+    {"id": "POL-1.1", "title": "Approval limits",
+     "text": "Any single invoice of $5,000 or more requires manager sign-off. Invoices of $10,000 or more require director approval. Approval limit thresholds apply approval authority per vendor."},
+    {"id": "POL-1.2", "title": "Split invoicing prohibited",
+     "text": "Splitting a purchase into several invoices to stay below an approval threshold is prohibited. Multiple invoices from the same vendor within 7 days are aggregated against the approval limit."},
+    {"id": "POL-2.1", "title": "Duplicate invoices",
+     "text": "Invoice numbers must be unique per vendor. Resubmitted, re-keyed or near-identical invoice numbers with identical amounts are treated as duplicate billing and must be rejected."},
+    {"id": "POL-3.1", "title": "Vendor onboarding",
+     "text": "Vendors must be in the master vendor registry with a valid tax ID and a verified bank account. A vendor bank account or address that matches an employee record is a conflict of interest and a shell vendor red flag."},
+    {"id": "POL-4.1", "title": "Contracted rate cards",
+     "text": "Unit prices must match the contracted MSA rate card and the purchase order price schedule. Price variance greater than 15 percent over contract requires a signed change order."},
+    {"id": "POL-4.2", "title": "Rush surcharges",
+     "text": "Rush or expedite surcharges are only payable when pre-approved in the purchase order. Verbal approval is not valid authorization for a rush surcharge."},
+    {"id": "POL-5.1", "title": "Travel and expense policy",
+     "text": "Only business travel is reimbursable. Personal travel, leisure, spa, resort, luxury goods, first class upgrades and entertainment unrelated to business are not reimbursable."},
+    {"id": "POL-5.2", "title": "Meals and gifts",
+     "text": "Business meals are capped at $75 per person. Client gifts are capped at $50 and must be logged in the gift register. Alcohol is not reimbursable."},
+    {"id": "POL-6.1", "title": "Arithmetic three-way match",
+     "text": "Invoice subtotal, tax and total must reconcile with line items within a $0.02 rounding tolerance. Three-way match compares purchase order, goods receipt and invoice."},
+    {"id": "POL-6.2", "title": "Document integrity",
+     "text": "Invoice PDFs must be system generated. Documents edited in image editors, with font mismatches or overlaid masks are treated as tampered and must be escalated."},
+    {"id": "POL-7.1", "title": "Round-sum and threshold-evading amounts",
+     "text": "Invoices with exact round sums or amounts just below approval thresholds are subject to enhanced review under the fraud risk framework."},
+    {"id": "POL-8.1", "title": "Justification requirements",
+     "text": "Every non-standard charge needs a written business justification referencing a purchase order number or approval record. Vague or contradictory justifications are rejected."},
+]

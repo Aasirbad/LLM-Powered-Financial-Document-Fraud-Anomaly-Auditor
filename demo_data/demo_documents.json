@@ -1,0 +1,3236 @@
+[
+ {
+  "doc_id": "D006927",
+  "doc_type": "T&E",
+  "vendor_id": "V0165",
+  "vendor_name": "Silver Digital Works GmbH",
+  "vendor_tax_id": "83-3693797",
+  "vendor_iban": "US73BANK892139452736",
+  "vendor_address": "6842 Park St, Unit 380",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-72626",
+  "date": "2026-01-01",
+  "po_number": "PO-174010",
+  "line_items": [
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 2.01,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 1.99,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 5,
+    "unit_price": 1.99,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 25.01,
+    "contract_price": 25.9
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 6,
+    "unit_price": 1.99,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 1.99,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 13,
+    "unit_price": 2.02,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 13,
+    "unit_price": 2.01,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 1.87,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.01,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 3,
+    "unit_price": 1.95,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 8,
+    "unit_price": 2.0,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 9,
+    "unit_price": 2.0,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 2.01,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 1.89,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 1.98,
+    "contract_price": 1.93
+   }
+  ],
+  "tax": 16.28,
+  "discount": 0.0,
+  "billed_total": 179.05,
+  "note": "Project milestone completed and accepted",
+  "pdf_producer": "Microsoft Print to PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9590839864873332,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009849",
+  "doc_type": "PO",
+  "vendor_id": "V0132",
+  "vendor_name": "Falcon United Works Co",
+  "vendor_tax_id": "81-1490891",
+  "vendor_iban": "US17BANK151987613135",
+  "vendor_address": "61 Sunset St, Unit 52",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-17935",
+  "date": "2026-01-01",
+  "po_number": "PO-466135",
+  "line_items": [
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 41,
+    "unit_price": 14.58,
+    "contract_price": 14.36
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 4,
+    "unit_price": 2.27,
+    "contract_price": 2.24
+   },
+   {
+    "item_code": "FA-MNT",
+    "description": "HVAC maintenance visit",
+    "qty": 1,
+    "unit_price": 234.33,
+    "contract_price": 226.72
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 52,
+    "unit_price": 13.94,
+    "contract_price": 14.36
+   },
+   {
+    "item_code": "IT-LIC",
+    "description": "Software license annual seat",
+    "qty": 1,
+    "unit_price": 187.15,
+    "contract_price": 189.5
+   },
+   {
+    "item_code": "TR-TRN",
+    "description": "Staff training workshop seat",
+    "qty": 1,
+    "unit_price": 300.81,
+    "contract_price": 287.71
+   },
+   {
+    "item_code": "OF-CHR",
+    "description": "Ergonomic office chair",
+    "qty": 2,
+    "unit_price": 314.57,
+    "contract_price": 316.2
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 57,
+    "unit_price": 2.2,
+    "contract_price": 2.24
+   },
+   {
+    "item_code": "FA-MNT",
+    "description": "HVAC maintenance visit",
+    "qty": 1,
+    "unit_price": 225.06,
+    "contract_price": 226.72
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 23,
+    "unit_price": 14.99,
+    "contract_price": 14.36
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 5,
+    "unit_price": 14.45,
+    "contract_price": 14.36
+   }
+  ],
+  "tax": 276.05,
+  "discount": 0.0,
+  "billed_total": 3726.7,
+  "note": "Per approved purchase order",
+  "pdf_producer": "Modified-Canvas",
+  "font_mismatch": true,
+  "mask_overlay": true,
+  "ocr_confidence": 0.9138326016209533,
+  "label": 1,
+  "fraud_type": "F4",
+  "leakage_usd": 1118.01
+ },
+ {
+  "doc_id": "D009807",
+  "doc_type": "PO",
+  "vendor_id": "V0186",
+  "vendor_name": "Atlas Global Industries Ltd",
+  "vendor_tax_id": "60-9352517",
+  "vendor_iban": "US59BANK678192929347",
+  "vendor_address": "3431 Church St, Unit 91",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-86520",
+  "date": "2026-01-03",
+  "po_number": "PO-986669",
+  "line_items": [
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 3,
+    "unit_price": 38.01,
+    "contract_price": 39.03
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 2,
+    "unit_price": 14.05,
+    "contract_price": 13.93
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 38.29,
+    "contract_price": 39.03
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 40.38,
+    "contract_price": 39.03
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 1,
+    "unit_price": 49.35,
+    "contract_price": 50.11
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 14.32,
+    "contract_price": 13.93
+   },
+   {
+    "item_code": "IT-MON",
+    "description": "Monitor 27in",
+    "qty": 2,
+    "unit_price": 297.09,
+    "contract_price": 286.71
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 8,
+    "unit_price": 40.67,
+    "contract_price": 39.03
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 10,
+    "unit_price": 52.13,
+    "contract_price": 50.11
+   }
+  ],
+  "tax": 310.56,
+  "discount": 0.0,
+  "billed_total": 2035.87,
+  "note": "Goods receipt confirmed by warehouse",
+  "pdf_producer": "GIMP 2.10",
+  "font_mismatch": false,
+  "mask_overlay": true,
+  "ocr_confidence": 0.8953609701427292,
+  "label": 1,
+  "fraud_type": "F4",
+  "leakage_usd": 610.76
+ },
+ {
+  "doc_id": "D008843",
+  "doc_type": "T&E",
+  "vendor_id": "V0140",
+  "vendor_name": "Nova Allied Partners Ltd",
+  "vendor_tax_id": "17-8970748",
+  "vendor_iban": "US48BANK692172068044",
+  "vendor_address": "3617 Hill St, Unit 156",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-59561",
+  "date": "2026-01-17",
+  "po_number": "PO-418821",
+  "line_items": [
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 12.94,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.32,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 3,
+    "unit_price": 13.1,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.72,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.05,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.88,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.57,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 2,
+    "unit_price": 13.55,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 3,
+    "unit_price": 13.8,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 3,
+    "unit_price": 14.05,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 2,
+    "unit_price": 13.24,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 12.9,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 14.08,
+    "contract_price": 13.41
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 12.93,
+    "contract_price": 13.41
+   }
+  ],
+  "tax": 53.43,
+  "discount": 0.0,
+  "billed_total": 350.25,
+  "note": "Rush surcharge pre-approved in PO PO-418821 per MSA clause 4.2",
+  "pdf_producer": "SAP Crystal Reports",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9385680610555325,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009422",
+  "doc_type": "Invoice",
+  "vendor_id": "V0179",
+  "vendor_name": "Summit National Supplies GmbH",
+  "vendor_tax_id": "58-6907534",
+  "vendor_iban": "US12BANK503867259230",
+  "vendor_address": "8493 Park St, Unit 30",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-14324",
+  "date": "2026-01-26",
+  "po_number": "PO-125351",
+  "line_items": [
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 2,
+    "unit_price": 38.57,
+    "contract_price": 38.57
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 30,
+    "unit_price": 38.57,
+    "contract_price": 38.57
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 2,
+    "unit_price": 34.85,
+    "contract_price": 34.85
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 18,
+    "unit_price": 34.85,
+    "contract_price": 34.85
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 21,
+    "unit_price": 101.21,
+    "contract_price": 101.21
+   }
+  ],
+  "tax": 730.2,
+  "discount": 0.0,
+  "billed_total": 4786.85,
+  "note": "Standard monthly service per MSA",
+  "pdf_producer": "QuickBooks PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9847500404640217,
+  "label": 1,
+  "fraud_type": "F1",
+  "leakage_usd": 1436.06
+ },
+ {
+  "doc_id": "D009421",
+  "doc_type": "PO",
+  "vendor_id": "V0179",
+  "vendor_name": "Summit National Supplies GmbH",
+  "vendor_tax_id": "58-6907534",
+  "vendor_iban": "US12BANK503867259230",
+  "vendor_address": "8493 Park St, Unit 30",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-83560",
+  "date": "2026-01-27",
+  "po_number": "PO-160251",
+  "line_items": [
+   {
+    "item_code": "MK-ADS",
+    "description": "Digital advertising campaign",
+    "qty": 1,
+    "unit_price": 1027.84,
+    "contract_price": 1027.84
+   },
+   {
+    "item_code": "IT-MON",
+    "description": "Monitor 27in",
+    "qty": 7,
+    "unit_price": 303.56,
+    "contract_price": 303.56
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 4,
+    "unit_price": 101.21,
+    "contract_price": 101.21
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 2,
+    "unit_price": 101.21,
+    "contract_price": 101.21
+   }
+  ],
+  "tax": 676.8,
+  "discount": 0.0,
+  "billed_total": 4436.82,
+  "note": "Quarterly maintenance as contracted",
+  "pdf_producer": "Microsoft Print to PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9755259611465702,
+  "label": 1,
+  "fraud_type": "F1",
+  "leakage_usd": 1331.05
+ },
+ {
+  "doc_id": "D009423",
+  "doc_type": "Invoice",
+  "vendor_id": "V0179",
+  "vendor_name": "Summit National Supplies GmbH",
+  "vendor_tax_id": "58-6907534",
+  "vendor_iban": "US12BANK503867259230",
+  "vendor_address": "8493 Park St, Unit 30",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-26219",
+  "date": "2026-01-28",
+  "po_number": "PO-884014",
+  "line_items": [
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 39,
+    "unit_price": 13.36,
+    "contract_price": 13.36
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 8,
+    "unit_price": 38.57,
+    "contract_price": 38.57
+   },
+   {
+    "item_code": "IT-MON",
+    "description": "Monitor 27in",
+    "qty": 2,
+    "unit_price": 303.56,
+    "contract_price": 303.56
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 34.85,
+    "contract_price": 34.85
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 19,
+    "unit_price": 13.36,
+    "contract_price": 13.36
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 3,
+    "unit_price": 38.57,
+    "contract_price": 38.57
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 142,
+    "unit_price": 13.36,
+    "contract_price": 13.36
+   }
+  ],
+  "tax": 672.88,
+  "discount": 0.0,
+  "billed_total": 4411.12,
+  "note": "Standard monthly service per MSA",
+  "pdf_producer": "QuickBooks PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9609632808431026,
+  "label": 1,
+  "fraud_type": "F1",
+  "leakage_usd": 1323.34
+ },
+ {
+  "doc_id": "D009681",
+  "doc_type": "Invoice",
+  "vendor_id": "V0254",
+  "vendor_name": "Delta Precision Partners Ltd",
+  "vendor_tax_id": "45-2819209",
+  "vendor_iban": "US44BANK192705697469",
+  "vendor_address": "7215 Cedar St, Unit 203",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-68028",
+  "date": "2026-01-30",
+  "po_number": "PO-629535",
+  "line_items": [
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 1,
+    "unit_price": 63.81,
+    "contract_price": 44.39
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 47.81,
+    "contract_price": 33.26
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 47.81,
+    "contract_price": 33.26
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 47.81,
+    "contract_price": 33.26
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 47.81,
+    "contract_price": 33.26
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 47.81,
+    "contract_price": 33.26
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 47.81,
+    "contract_price": 33.26
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 47.81,
+    "contract_price": 33.26
+   }
+  ],
+  "tax": 19.92,
+  "discount": 0.0,
+  "billed_total": 418.4,
+  "note": "Project milestone completed and accepted",
+  "pdf_producer": "Zoho Invoice",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9463959704911616,
+  "label": 1,
+  "fraud_type": "F3",
+  "leakage_usd": 125.52
+ },
+ {
+  "doc_id": "D009901",
+  "doc_type": "T&E",
+  "vendor_id": "V0059",
+  "vendor_name": "Cobalt Precision Logistics Ltd",
+  "vendor_tax_id": "56-2754059",
+  "vendor_iban": "US95BANK215094145916",
+  "vendor_address": "9264 Elm St, Unit 248",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-75183",
+  "date": "2026-02-01",
+  "po_number": "PO-913896",
+  "line_items": [
+   {
+    "item_code": "FA-MNT",
+    "description": "HVAC maintenance visit",
+    "qty": 4,
+    "unit_price": 178.24,
+    "contract_price": 181.14
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 43,
+    "unit_price": 35.45,
+    "contract_price": 33.47
+   }
+  ],
+  "tax": 223.73,
+  "discount": 0.0,
+  "billed_total": 2461.04,
+  "note": "Team engagement offsite spa weekend resort",
+  "pdf_producer": "Zoho Invoice",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9767678854752911,
+  "label": 1,
+  "fraud_type": "F5",
+  "leakage_usd": 738.31
+ },
+ {
+  "doc_id": "D001990",
+  "doc_type": "T&E",
+  "vendor_id": "V0271",
+  "vendor_name": "Zenith United Services GmbH",
+  "vendor_tax_id": "47-5490364",
+  "vendor_iban": "US62BANK482931294268",
+  "vendor_address": "3050 Church St, Unit 245",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-47838",
+  "date": "2026-02-14",
+  "po_number": "PO-265459",
+  "line_items": [
+   {
+    "item_code": "MK-PRT",
+    "description": "Marketing print collateral batch",
+    "qty": 2,
+    "unit_price": 407.6,
+    "contract_price": 409.92
+   },
+   {
+    "item_code": "MK-ADS",
+    "description": "Digital advertising campaign",
+    "qty": 1,
+    "unit_price": 1209.28,
+    "contract_price": 1187.59
+   },
+   {
+    "item_code": "IT-LIC",
+    "description": "Software license annual seat",
+    "qty": 6,
+    "unit_price": 148.7,
+    "contract_price": 149.01
+   },
+   {
+    "item_code": "IT-LIC",
+    "description": "Software license annual seat",
+    "qty": 1,
+    "unit_price": 147.29,
+    "contract_price": 149.01
+   },
+   {
+    "item_code": "PR-AUD",
+    "description": "Audit assurance hourly",
+    "qty": 3,
+    "unit_price": 161.44,
+    "contract_price": 168.16
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 11,
+    "unit_price": 36.03,
+    "contract_price": 34.91
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 2,
+    "unit_price": 34.15,
+    "contract_price": 34.91
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 18,
+    "unit_price": 34.55,
+    "contract_price": 34.91
+   },
+   {
+    "item_code": "IT-LIC",
+    "description": "Software license annual seat",
+    "qty": 2,
+    "unit_price": 145.41,
+    "contract_price": 149.01
+   },
+   {
+    "item_code": "PR-AUD",
+    "description": "Audit assurance hourly",
+    "qty": 2,
+    "unit_price": 175.84,
+    "contract_price": 168.16
+   },
+   {
+    "item_code": "OF-CHR",
+    "description": "Ergonomic office chair",
+    "qty": 4,
+    "unit_price": 356.57,
+    "contract_price": 347.89
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 1,
+    "unit_price": 36.47,
+    "contract_price": 34.91
+   },
+   {
+    "item_code": "MK-PRT",
+    "description": "Marketing print collateral batch",
+    "qty": 1,
+    "unit_price": 425.11,
+    "contract_price": 409.92
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 4,
+    "unit_price": 33.89,
+    "contract_price": 34.91
+   }
+  ],
+  "tax": 584.06,
+  "discount": 0.0,
+  "billed_total": 7884.8,
+  "note": "Quarterly maintenance as contracted",
+  "pdf_producer": "Chrome Skia/PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9534882245991249,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009911",
+  "doc_type": "T&E",
+  "vendor_id": "V0142",
+  "vendor_name": "Atlas Allied Supplies GmbH",
+  "vendor_tax_id": "28-1868712",
+  "vendor_iban": "US23BANK278024008305",
+  "vendor_address": "1065 Maple St, Unit 113",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-83089",
+  "date": "2026-02-23",
+  "po_number": "PO-615342",
+  "line_items": [
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 11,
+    "unit_price": 2.28,
+    "contract_price": 2.25
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 14,
+    "unit_price": 5.31,
+    "contract_price": 5.29
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 2,
+    "unit_price": 16.7,
+    "contract_price": 16.8
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 3,
+    "unit_price": 16.93,
+    "contract_price": 16.8
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 3,
+    "unit_price": 38.02,
+    "contract_price": 36.33
+   }
+  ],
+  "tax": 23.81,
+  "discount": 0.0,
+  "billed_total": 321.48,
+  "note": "Consulting retainer miscellaneous services as agreed",
+  "pdf_producer": "Chrome Skia/PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9909822175257288,
+  "label": 1,
+  "fraud_type": "F5",
+  "leakage_usd": 96.44
+ },
+ {
+  "doc_id": "D009997",
+  "doc_type": "PO",
+  "vendor_id": "V0249",
+  "vendor_name": "Ember Metro Works Inc",
+  "vendor_tax_id": "14-1757043",
+  "vendor_iban": "US72BANK644026539262",
+  "vendor_address": "7478 Elm St, Unit 244",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-61663",
+  "date": "2026-02-28",
+  "po_number": "PO-714486",
+  "line_items": [
+   {
+    "item_code": "MISC",
+    "description": "Professional services lump sum",
+    "qty": 1,
+    "unit_price": 4090.91,
+    "contract_price": 4242.3
+   }
+  ],
+  "tax": 409.09,
+  "discount": 0.0,
+  "billed_total": 4500.0,
+  "note": "Professional services lump sum",
+  "pdf_producer": "Oracle BI Publisher",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9584020915911395,
+  "label": 1,
+  "fraud_type": "F6",
+  "leakage_usd": 1350.0
+ },
+ {
+  "doc_id": "D009499",
+  "doc_type": "T&E",
+  "vendor_id": "V0271",
+  "vendor_name": "Zenith United Services GmbH",
+  "vendor_tax_id": "47-5490364",
+  "vendor_iban": "US62BANK482931294268",
+  "vendor_address": "3050 Church St, Unit 245",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-47838R",
+  "date": "2026-03-10",
+  "po_number": "PO-265459",
+  "line_items": [
+   {
+    "item_code": "MK-PRT",
+    "description": "Marketing print collateral batch",
+    "qty": 2,
+    "unit_price": 407.6,
+    "contract_price": 409.92
+   },
+   {
+    "item_code": "MK-ADS",
+    "description": "Digital advertising campaign",
+    "qty": 1,
+    "unit_price": 1209.28,
+    "contract_price": 1187.59
+   },
+   {
+    "item_code": "IT-LIC",
+    "description": "Software license annual seat",
+    "qty": 6,
+    "unit_price": 148.7,
+    "contract_price": 149.01
+   },
+   {
+    "item_code": "IT-LIC",
+    "description": "Software license annual seat",
+    "qty": 1,
+    "unit_price": 147.29,
+    "contract_price": 149.01
+   },
+   {
+    "item_code": "PR-AUD",
+    "description": "Audit assurance hourly",
+    "qty": 3,
+    "unit_price": 161.44,
+    "contract_price": 168.16
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 11,
+    "unit_price": 36.03,
+    "contract_price": 34.91
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 2,
+    "unit_price": 34.15,
+    "contract_price": 34.91
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 18,
+    "unit_price": 34.55,
+    "contract_price": 34.91
+   },
+   {
+    "item_code": "IT-LIC",
+    "description": "Software license annual seat",
+    "qty": 2,
+    "unit_price": 145.41,
+    "contract_price": 149.01
+   },
+   {
+    "item_code": "PR-AUD",
+    "description": "Audit assurance hourly",
+    "qty": 2,
+    "unit_price": 175.84,
+    "contract_price": 168.16
+   },
+   {
+    "item_code": "OF-CHR",
+    "description": "Ergonomic office chair",
+    "qty": 4,
+    "unit_price": 356.57,
+    "contract_price": 347.89
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 1,
+    "unit_price": 36.47,
+    "contract_price": 34.91
+   },
+   {
+    "item_code": "MK-PRT",
+    "description": "Marketing print collateral batch",
+    "qty": 1,
+    "unit_price": 425.11,
+    "contract_price": 409.92
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 4,
+    "unit_price": 33.89,
+    "contract_price": 34.91
+   }
+  ],
+  "tax": 584.06,
+  "discount": 0.0,
+  "billed_total": 7884.8,
+  "note": "Quarterly maintenance as contracted",
+  "pdf_producer": "Chrome Skia/PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9534882245991249,
+  "label": 1,
+  "fraud_type": "F1",
+  "leakage_usd": 2365.44
+ },
+ {
+  "doc_id": "D009960",
+  "doc_type": "T&E",
+  "vendor_id": "V0160",
+  "vendor_name": "Falcon United Partners Ltd",
+  "vendor_tax_id": "47-8215072",
+  "vendor_iban": "US26BANK865049258009",
+  "vendor_address": "6687 Oak St, Unit 46",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-96332",
+  "date": "2026-03-17",
+  "po_number": "PO-391457",
+  "line_items": [
+   {
+    "item_code": "MISC",
+    "description": "Professional services lump sum",
+    "qty": 1,
+    "unit_price": 8746.41,
+    "contract_price": 8392.91
+   }
+  ],
+  "tax": 437.32,
+  "discount": 0.0,
+  "billed_total": 9183.73,
+  "note": "Professional services lump sum",
+  "pdf_producer": "Microsoft Print to PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9586255935585087,
+  "label": 1,
+  "fraud_type": "F6",
+  "leakage_usd": 2755.12
+ },
+ {
+  "doc_id": "D003912",
+  "doc_type": "Invoice",
+  "vendor_id": "V0060",
+  "vendor_name": "Orion Allied Supplies Inc",
+  "vendor_tax_id": "66-6619259",
+  "vendor_iban": "US64BANK658829565736",
+  "vendor_address": "4763 Church St, Unit 166",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-95837",
+  "date": "2026-03-26",
+  "po_number": "PO-151765",
+  "line_items": [
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 1,
+    "unit_price": 37.78,
+    "contract_price": 33.86
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 1,
+    "unit_price": 37.78,
+    "contract_price": 33.86
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 28.9,
+    "contract_price": 25.9
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 1,
+    "unit_price": 19.84,
+    "contract_price": 17.78
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 1,
+    "unit_price": 19.84,
+    "contract_price": 17.78
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 1,
+    "unit_price": 19.84,
+    "contract_price": 17.78
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 1,
+    "unit_price": 19.84,
+    "contract_price": 17.78
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 28.9,
+    "contract_price": 25.9
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 1,
+    "unit_price": 19.84,
+    "contract_price": 17.78
+   }
+  ],
+  "tax": 11.63,
+  "discount": 0.0,
+  "billed_total": 244.19,
+  "note": "Delivered per PO schedule",
+  "pdf_producer": "QuickBooks PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.960260143488036,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D007853",
+  "doc_type": "Invoice",
+  "vendor_id": "V0206",
+  "vendor_name": "Zenith Global Industries LLC",
+  "vendor_tax_id": "97-4133960",
+  "vendor_iban": "US40BANK297375902017",
+  "vendor_address": "2438 Maple St, Unit 379",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-38296",
+  "date": "2026-04-04",
+  "po_number": "PO-581290",
+  "line_items": [
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 4,
+    "unit_price": 41.31,
+    "contract_price": 41.79
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 2,
+    "unit_price": 49.81,
+    "contract_price": 51.5
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 3,
+    "unit_price": 52.41,
+    "contract_price": 51.5
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 10,
+    "unit_price": 2.29,
+    "contract_price": 2.19
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 8,
+    "unit_price": 2.25,
+    "contract_price": 2.19
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 1,
+    "unit_price": 40.62,
+    "contract_price": 41.79
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 5,
+    "unit_price": 6.37,
+    "contract_price": 6.08
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 2,
+    "unit_price": 25.17,
+    "contract_price": 24.15
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 5,
+    "unit_price": 6.36,
+    "contract_price": 6.08
+   },
+   {
+    "item_code": "FA-MNT",
+    "description": "HVAC maintenance visit",
+    "qty": 1,
+    "unit_price": 228.68,
+    "contract_price": 225.34
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 6,
+    "unit_price": 24.1,
+    "contract_price": 24.15
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 19,
+    "unit_price": 2.17,
+    "contract_price": 2.19
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 7,
+    "unit_price": 2.13,
+    "contract_price": 2.19
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 4,
+    "unit_price": 24.32,
+    "contract_price": 24.15
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.23,
+    "contract_price": 2.19
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 6,
+    "unit_price": 6.2,
+    "contract_price": 6.08
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.12,
+    "contract_price": 2.19
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 18,
+    "unit_price": 2.23,
+    "contract_price": 2.19
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 7,
+    "unit_price": 24.42,
+    "contract_price": 24.15
+   }
+  ],
+  "tax": 69.85,
+  "discount": 0.0,
+  "billed_total": 1466.78,
+  "note": "Annual renewal per contract",
+  "pdf_producer": "SAP Crystal Reports",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9847282338723022,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D003424",
+  "doc_type": "Invoice",
+  "vendor_id": "V0290",
+  "vendor_name": "Nova Metro Consulting LLC",
+  "vendor_tax_id": "14-7481617",
+  "vendor_iban": "US10BANK771369341237",
+  "vendor_address": "6112 Elm St, Unit 48",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-61782",
+  "date": "2026-04-17",
+  "po_number": "PO-531250",
+  "line_items": [
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 21,
+    "unit_price": 1.66,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 10,
+    "unit_price": 1.77,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 1.78,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 8,
+    "unit_price": 1.77,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 1,
+    "unit_price": 54.11,
+    "contract_price": 56.31
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 39,
+    "unit_price": 1.65,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 4,
+    "unit_price": 1.73,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 2,
+    "unit_price": 58.39,
+    "contract_price": 56.31
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 5,
+    "unit_price": 1.77,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 3,
+    "unit_price": 1.72,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 7,
+    "unit_price": 1.7,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 24,
+    "unit_price": 1.78,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 17,
+    "unit_price": 1.74,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 9,
+    "unit_price": 1.7,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 8,
+    "unit_price": 1.64,
+    "contract_price": 1.7
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 24,
+    "unit_price": 1.64,
+    "contract_price": 1.7
+   }
+  ],
+  "tax": 38.13,
+  "discount": 0.0,
+  "billed_total": 514.78,
+  "note": "Goods receipt confirmed by warehouse",
+  "pdf_producer": "SAP Crystal Reports",
+  "font_mismatch": true,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9688032382980284,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009858",
+  "doc_type": "T&E",
+  "vendor_id": "V0061",
+  "vendor_name": "Atlas National Logistics LLC",
+  "vendor_tax_id": "19-6234568",
+  "vendor_iban": "US98BANK471079654171",
+  "vendor_address": "2075 Oak St, Unit 63",
+  "vendor_iban_verified": false,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-74126",
+  "date": "2026-05-21",
+  "po_number": "PO-153307",
+  "line_items": [
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 38.24,
+    "contract_price": 36.68
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 36.44,
+    "contract_price": 36.68
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 2,
+    "unit_price": 75.59,
+    "contract_price": 77.63
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 36.69,
+    "contract_price": 36.68
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 1,
+    "unit_price": 56.38,
+    "contract_price": 57.3
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 38.49,
+    "contract_price": 36.68
+   }
+  ],
+  "tax": 64.34,
+  "discount": 0.0,
+  "billed_total": 421.76,
+  "note": "Goods receipt confirmed by warehouse",
+  "pdf_producer": "Free PDF Editor Online",
+  "font_mismatch": true,
+  "mask_overlay": false,
+  "ocr_confidence": 0.8942589156095034,
+  "label": 1,
+  "fraud_type": "F4",
+  "leakage_usd": 126.53
+ },
+ {
+  "doc_id": "D003410",
+  "doc_type": "PO",
+  "vendor_id": "V0165",
+  "vendor_name": "Silver Digital Works GmbH",
+  "vendor_tax_id": "83-3693797",
+  "vendor_iban": "US73BANK892139452736",
+  "vendor_address": "6842 Park St, Unit 380",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-45777",
+  "date": "2026-06-01",
+  "po_number": "PO-931556",
+  "line_items": [
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 8,
+    "unit_price": 2.01,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 4,
+    "unit_price": 1.96,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 2,
+    "unit_price": 25.82,
+    "contract_price": 25.9
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 19,
+    "unit_price": 1.95,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 1.9,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 1.99,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 27.11,
+    "contract_price": 25.9
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 5,
+    "unit_price": 2.01,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 2.0,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.0,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 13,
+    "unit_price": 1.99,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 1,
+    "unit_price": 20.23,
+    "contract_price": 21.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 1.89,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 3,
+    "unit_price": 1.97,
+    "contract_price": 1.93
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 2,
+    "unit_price": 20.98,
+    "contract_price": 21.0
+   }
+  ],
+  "tax": 25.93,
+  "discount": 0.0,
+  "billed_total": 285.24,
+  "note": "Goods receipt confirmed by warehouse",
+  "pdf_producer": "Microsoft Print to PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.980942092386658,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009573",
+  "doc_type": "Statement",
+  "vendor_id": "S0007",
+  "vendor_name": "Falcon Metro Trading Corp",
+  "vendor_tax_id": "XX-804393",
+  "vendor_iban": "US74BANK574914097640",
+  "vendor_address": "309 River St, Unit 87",
+  "vendor_iban_verified": false,
+  "vendor_in_registry": false,
+  "invoice_number": "INV-2026-67563",
+  "date": "2026-06-12",
+  "po_number": "PO-919984",
+  "line_items": [
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 47,
+    "unit_price": 1.85,
+    "contract_price": 1.79
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 1,
+    "unit_price": 62.35,
+    "contract_price": 60.73
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 2,
+    "unit_price": 65.86,
+    "contract_price": 63.35
+   }
+  ],
+  "tax": 22.48,
+  "discount": 0.0,
+  "billed_total": 303.5,
+  "note": "Consulting and miscellaneous services",
+  "pdf_producer": "Zoho Invoice",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9538632064419426,
+  "label": 1,
+  "fraud_type": "F2",
+  "leakage_usd": 91.05
+ },
+ {
+  "doc_id": "D006482",
+  "doc_type": "T&E",
+  "vendor_id": "V0084",
+  "vendor_name": "Summit Allied Works Co",
+  "vendor_tax_id": "73-8131560",
+  "vendor_iban": "US73BANK359643342827",
+  "vendor_address": "4992 Mill St, Unit 72",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-41702",
+  "date": "2026-06-13",
+  "po_number": "PO-525764",
+  "line_items": [
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 2,
+    "unit_price": 15.06,
+    "contract_price": 15.01
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 5,
+    "unit_price": 6.13,
+    "contract_price": 6.35
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 15.16,
+    "contract_price": 15.01
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 1,
+    "unit_price": 6.1,
+    "contract_price": 6.35
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 2,
+    "unit_price": 15.51,
+    "contract_price": 15.01
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 2,
+    "unit_price": 6.27,
+    "contract_price": 6.35
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 3,
+    "unit_price": 6.6,
+    "contract_price": 6.35
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 1,
+    "unit_price": 6.63,
+    "contract_price": 6.35
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 3,
+    "unit_price": 6.31,
+    "contract_price": 6.35
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 1,
+    "unit_price": 6.54,
+    "contract_price": 6.35
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 1,
+    "unit_price": 6.51,
+    "contract_price": 6.35
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 30.36,
+    "contract_price": 30.19
+   }
+  ],
+  "tax": 38.58,
+  "discount": 0.0,
+  "billed_total": 252.94,
+  "note": "Project milestone completed and accepted",
+  "pdf_producer": "Zoho Invoice",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9275306179665456,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009993",
+  "doc_type": "Invoice",
+  "vendor_id": "V0289",
+  "vendor_name": "Delta Allied Solutions Corp",
+  "vendor_tax_id": "44-3829699",
+  "vendor_iban": "US63BANK385055247859",
+  "vendor_address": "7191 Church St, Unit 141",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-62221",
+  "date": "2026-06-27",
+  "po_number": "PO-685558",
+  "line_items": [
+   {
+    "item_code": "MISC",
+    "description": "Professional services lump sum",
+    "qty": 1,
+    "unit_price": 8930.68,
+    "contract_price": 8886.99
+   }
+  ],
+  "tax": 446.53,
+  "discount": 0.0,
+  "billed_total": 9377.21,
+  "note": "Professional services lump sum",
+  "pdf_producer": "Oracle BI Publisher",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9613117135820956,
+  "label": 1,
+  "fraud_type": "F6",
+  "leakage_usd": 2813.16
+ },
+ {
+  "doc_id": "D002542",
+  "doc_type": "T&E",
+  "vendor_id": "V0193",
+  "vendor_name": "Atlas Metro Works Inc",
+  "vendor_tax_id": "42-3140886",
+  "vendor_iban": "US71BANK669786069469",
+  "vendor_address": "4273 Cedar St, Unit 115",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "SUB-V0193-2026-07",
+  "date": "2026-07-07",
+  "po_number": "PO-229340",
+  "line_items": [
+   {
+    "item_code": "OF-CHR",
+    "description": "Ergonomic office chair",
+    "qty": 2,
+    "unit_price": 275.84,
+    "contract_price": 275.84
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 9,
+    "unit_price": 15.26,
+    "contract_price": 15.26
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 6,
+    "unit_price": 15.26,
+    "contract_price": 15.26
+   }
+  ],
+  "tax": 39.03,
+  "discount": 0.0,
+  "billed_total": 819.61,
+  "note": "Monthly subscription fee",
+  "pdf_producer": "Zoho Invoice",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9596467598271015,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D004591",
+  "doc_type": "Invoice",
+  "vendor_id": "V0026",
+  "vendor_name": "Summit National Supplies Co",
+  "vendor_tax_id": "77-3369855",
+  "vendor_iban": "US83BANK429922957148",
+  "vendor_address": "4191 Elm St, Unit 209",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-75399",
+  "date": "2026-07-10",
+  "po_number": "PO-263878",
+  "line_items": [
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 2,
+    "unit_price": 14.69,
+    "contract_price": 15.28
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 20,
+    "unit_price": 1.95,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 4,
+    "unit_price": 1.91,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 3,
+    "unit_price": 1.88,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 15.72,
+    "contract_price": 15.28
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 6,
+    "unit_price": 1.99,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 1.97,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 15.74,
+    "contract_price": 15.28
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 16.01,
+    "contract_price": 15.28
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 14.84,
+    "contract_price": 15.28
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 1,
+    "unit_price": 52.78,
+    "contract_price": 54.35
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 4,
+    "unit_price": 15.76,
+    "contract_price": 15.28
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 11,
+    "unit_price": 1.9,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.01,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 2,
+    "unit_price": 15.62,
+    "contract_price": 15.28
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 7,
+    "unit_price": 1.94,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 14,
+    "unit_price": 1.95,
+    "contract_price": 1.94
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 1,
+    "unit_price": 76.97,
+    "contract_price": 73.79
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 15.19,
+    "contract_price": 15.28
+   }
+  ],
+  "tax": 46.09,
+  "discount": 0.0,
+  "billed_total": 506.98,
+  "note": "Goods receipt confirmed by warehouse",
+  "pdf_producer": "Oracle BI Publisher",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9510472893129632,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D004636",
+  "doc_type": "PO",
+  "vendor_id": "V0213",
+  "vendor_name": "Prime Allied Partners GmbH",
+  "vendor_tax_id": "32-3567796",
+  "vendor_iban": "US94BANK494852561547",
+  "vendor_address": "8122 Mill St, Unit 312",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-82077",
+  "date": "2026-07-12",
+  "po_number": "PO-831949",
+  "line_items": [
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 2,
+    "unit_price": 68.34,
+    "contract_price": 67.19
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 1,
+    "unit_price": 41.66,
+    "contract_price": 39.73
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.11,
+    "contract_price": 12.52
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.06,
+    "contract_price": 12.52
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 12.98,
+    "contract_price": 12.52
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 3,
+    "unit_price": 67.42,
+    "contract_price": 67.19
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 7,
+    "unit_price": 25.42,
+    "contract_price": 25.19
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 2,
+    "unit_price": 38.05,
+    "contract_price": 36.89
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 6,
+    "unit_price": 36.4,
+    "contract_price": 36.89
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 5,
+    "unit_price": 25.05,
+    "contract_price": 25.19
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 4,
+    "unit_price": 25.84,
+    "contract_price": 25.19
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 10,
+    "unit_price": 12.89,
+    "contract_price": 12.52
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 7,
+    "unit_price": 38.39,
+    "contract_price": 36.89
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 37.64,
+    "contract_price": 36.89
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 10,
+    "unit_price": 25.28,
+    "contract_price": 25.19
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 1,
+    "unit_price": 84.81,
+    "contract_price": 83.91
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 3,
+    "unit_price": 31.16,
+    "contract_price": 30.3
+   },
+   {
+    "item_code": "PR-AUD",
+    "description": "Audit assurance hourly",
+    "qty": 3,
+    "unit_price": 155.1,
+    "contract_price": 149.04
+   }
+  ],
+  "tax": 441.44,
+  "discount": 0.0,
+  "billed_total": 2893.9,
+  "note": "Standard monthly service per MSA",
+  "pdf_producer": "SAP Crystal Reports",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9534813608272431,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009464",
+  "doc_type": "PO",
+  "vendor_id": "V0213",
+  "vendor_name": "Prime Allied Partners GmbH",
+  "vendor_tax_id": "32-3567796",
+  "vendor_iban": "US94BANK494852561547",
+  "vendor_address": "8122 Mill St, Unit 312",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-82077-1",
+  "date": "2026-08-06",
+  "po_number": "PO-831949",
+  "line_items": [
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 2,
+    "unit_price": 68.34,
+    "contract_price": 67.19
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 1,
+    "unit_price": 41.66,
+    "contract_price": 39.73
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.11,
+    "contract_price": 12.52
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 13.06,
+    "contract_price": 12.52
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 1,
+    "unit_price": 12.98,
+    "contract_price": 12.52
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 3,
+    "unit_price": 67.42,
+    "contract_price": 67.19
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 7,
+    "unit_price": 25.42,
+    "contract_price": 25.19
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 2,
+    "unit_price": 38.05,
+    "contract_price": 36.89
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 6,
+    "unit_price": 36.4,
+    "contract_price": 36.89
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 5,
+    "unit_price": 25.05,
+    "contract_price": 25.19
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 4,
+    "unit_price": 25.84,
+    "contract_price": 25.19
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 10,
+    "unit_price": 12.89,
+    "contract_price": 12.52
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 7,
+    "unit_price": 38.39,
+    "contract_price": 36.89
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 37.64,
+    "contract_price": 36.89
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 10,
+    "unit_price": 25.28,
+    "contract_price": 25.19
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 1,
+    "unit_price": 84.81,
+    "contract_price": 83.91
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 3,
+    "unit_price": 31.16,
+    "contract_price": 30.3
+   },
+   {
+    "item_code": "PR-AUD",
+    "description": "Audit assurance hourly",
+    "qty": 3,
+    "unit_price": 155.1,
+    "contract_price": 149.04
+   }
+  ],
+  "tax": 441.44,
+  "discount": 0.0,
+  "billed_total": 2893.9,
+  "note": "Standard monthly service per MSA",
+  "pdf_producer": "SAP Crystal Reports",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9534813608272431,
+  "label": 1,
+  "fraud_type": "F1",
+  "leakage_usd": 868.17
+ },
+ {
+  "doc_id": "D009765",
+  "doc_type": "T&E",
+  "vendor_id": "V0211",
+  "vendor_name": "Delta Digital Works Corp",
+  "vendor_tax_id": "81-9455891",
+  "vendor_iban": "US23BANK555361981334",
+  "vendor_address": "9719 River St, Unit 7",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-35065",
+  "date": "2026-08-14",
+  "po_number": "PO-433912",
+  "line_items": [
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 47,
+    "unit_price": 15.37,
+    "contract_price": 15.02
+   },
+   {
+    "item_code": "PR-LEG",
+    "description": "Legal advisory hourly",
+    "qty": 2,
+    "unit_price": 220.51,
+    "contract_price": 221.37
+   },
+   {
+    "item_code": "OF-CHR",
+    "description": "Ergonomic office chair",
+    "qty": 1,
+    "unit_price": 246.24,
+    "contract_price": 250.42
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 167,
+    "unit_price": 1.7,
+    "contract_price": 1.67
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 391,
+    "unit_price": 1.64,
+    "contract_price": 1.67
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 9,
+    "unit_price": 87.55,
+    "contract_price": 85.74
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 3,
+    "unit_price": 37.67,
+    "contract_price": 37.71
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 8,
+    "unit_price": 1.7,
+    "contract_price": 1.67
+   }
+  ],
+  "tax": 162.47,
+  "discount": 0.0,
+  "billed_total": 4263.11,
+  "note": "Project milestone completed and accepted",
+  "pdf_producer": "Chrome Skia/PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9351430988570073,
+  "label": 1,
+  "fraud_type": "F3",
+  "leakage_usd": 1278.93
+ },
+ {
+  "doc_id": "D009607",
+  "doc_type": "Invoice",
+  "vendor_id": "S0031",
+  "vendor_name": "Delta Industrial Industries Corp",
+  "vendor_tax_id": "928-16256",
+  "vendor_iban": "US48BANK448181582899",
+  "vendor_address": "1354 Oak St, Unit 191",
+  "vendor_iban_verified": false,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-46586",
+  "date": "2026-09-19",
+  "po_number": "PO-476591",
+  "line_items": [
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 33,
+    "unit_price": 7.88,
+    "contract_price": 7.54
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 4,
+    "unit_price": 46.65,
+    "contract_price": 46.32
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 28,
+    "unit_price": 28.4,
+    "contract_price": 26.52
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 16,
+    "unit_price": 15.0,
+    "contract_price": 14.06
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 19,
+    "unit_price": 7.58,
+    "contract_price": 7.54
+   },
+   {
+    "item_code": "OF-STA",
+    "description": "Stationery bundle",
+    "qty": 7,
+    "unit_price": 46.94,
+    "contract_price": 46.32
+   }
+  ],
+  "tax": 156.36,
+  "discount": 0.0,
+  "billed_total": 2110.8,
+  "note": "Consulting and miscellaneous services",
+  "pdf_producer": "SAP Crystal Reports",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9779689967920628,
+  "label": 1,
+  "fraud_type": "F2",
+  "leakage_usd": 633.24
+ },
+ {
+  "doc_id": "D001642",
+  "doc_type": "Invoice",
+  "vendor_id": "V0192",
+  "vendor_name": "Crest Digital Consulting Co",
+  "vendor_tax_id": "49-3211861",
+  "vendor_iban": "US69BANK168117413946",
+  "vendor_address": "8108 Oak St, Unit 253",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-28729",
+  "date": "2026-10-14",
+  "po_number": "PO-468005",
+  "line_items": [
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 4,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 5,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 4,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 8,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 2,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 4,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 8,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 1,
+    "unit_price": 2.2,
+    "contract_price": 2.0
+   }
+  ],
+  "tax": 7.57,
+  "discount": 0.0,
+  "billed_total": 102.17,
+  "note": "Per approved purchase order",
+  "pdf_producer": "QuickBooks PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9467764936174519,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D001245",
+  "doc_type": "Invoice",
+  "vendor_id": "V0289",
+  "vendor_name": "Delta Allied Solutions Corp",
+  "vendor_tax_id": "44-3829699",
+  "vendor_iban": "US63BANK385055247859",
+  "vendor_address": "7191 Church St, Unit 141",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-22298",
+  "date": "2026-10-21",
+  "po_number": "PO-902030",
+  "line_items": [
+   {
+    "item_code": "TR-TRN",
+    "description": "Staff training workshop seat",
+    "qty": 1,
+    "unit_price": 268.08,
+    "contract_price": 274.18
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 1,
+    "unit_price": 50.42,
+    "contract_price": 50.64
+   },
+   {
+    "item_code": "MF-CMP",
+    "description": "Electronic component lot",
+    "qty": 1,
+    "unit_price": 274.75,
+    "contract_price": 283.71
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 3,
+    "unit_price": 48.89,
+    "contract_price": 50.64
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 4,
+    "unit_price": 49.96,
+    "contract_price": 50.64
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 3,
+    "unit_price": 49.08,
+    "contract_price": 50.64
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 6,
+    "unit_price": 50.75,
+    "contract_price": 50.64
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 3,
+    "unit_price": 50.28,
+    "contract_price": 50.64
+   }
+  ],
+  "tax": 77.12,
+  "discount": 0.0,
+  "billed_total": 1619.46,
+  "note": "Delivered per PO schedule",
+  "pdf_producer": "Adobe Acrobat Pro (annotated)",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9545666244222123,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009586",
+  "doc_type": "Invoice",
+  "vendor_id": "S0018",
+  "vendor_name": "Atlas National Logistics GmbH",
+  "vendor_tax_id": "00-0000000",
+  "vendor_iban": "US75BANK822047108924",
+  "vendor_address": "8696 Elm St, Unit 327",
+  "vendor_iban_verified": false,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-33254",
+  "date": "2026-10-22",
+  "po_number": "PO-936797",
+  "line_items": [
+   {
+    "item_code": "MF-CMP",
+    "description": "Electronic component lot",
+    "qty": 2,
+    "unit_price": 395.78,
+    "contract_price": 381.4
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 32.2,
+    "contract_price": 31.73
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 3,
+    "unit_price": 39.2,
+    "contract_price": 37.43
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 2,
+    "unit_price": 40.74,
+    "contract_price": 37.43
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 4,
+    "unit_price": 38.87,
+    "contract_price": 37.43
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 3,
+    "unit_price": 37.51,
+    "contract_price": 37.43
+   },
+   {
+    "item_code": "FA-CLN",
+    "description": "Facility cleaning service hourly",
+    "qty": 1,
+    "unit_price": 33.34,
+    "contract_price": 31.73
+   }
+  ],
+  "tax": 105.94,
+  "discount": 0.0,
+  "billed_total": 1430.13,
+  "note": "Consulting and miscellaneous services",
+  "pdf_producer": "SAP Crystal Reports",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9774752406759064,
+  "label": 1,
+  "fraud_type": "F2",
+  "leakage_usd": 429.04
+ },
+ {
+  "doc_id": "D008063",
+  "doc_type": "Invoice",
+  "vendor_id": "V0041",
+  "vendor_name": "Delta Metro Supplies Inc",
+  "vendor_tax_id": "17-3322852",
+  "vendor_iban": "US36BANK900371665689",
+  "vendor_address": "4889 Church St, Unit 180",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-23572",
+  "date": "2026-11-08",
+  "po_number": "PO-520535",
+  "line_items": [
+   {
+    "item_code": "MF-CMP",
+    "description": "Electronic component lot",
+    "qty": 2,
+    "unit_price": 411.83,
+    "contract_price": 393.26
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 12,
+    "unit_price": 14.21,
+    "contract_price": 14.27
+   },
+   {
+    "item_code": "MK-PRT",
+    "description": "Marketing print collateral batch",
+    "qty": 1,
+    "unit_price": 403.94,
+    "contract_price": 407.22
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 15,
+    "unit_price": 18.21,
+    "contract_price": 18.48
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 2,
+    "unit_price": 54.04,
+    "contract_price": 53.27
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 4,
+    "unit_price": 39.16,
+    "contract_price": 38.44
+   },
+   {
+    "item_code": "ML-MEL",
+    "description": "Business meal client lunch",
+    "qty": 2,
+    "unit_price": 55.02,
+    "contract_price": 53.27
+   },
+   {
+    "item_code": "TR-TAX",
+    "description": "Ground transport business",
+    "qty": 1,
+    "unit_price": 38.29,
+    "contract_price": 38.44
+   },
+   {
+    "item_code": "LG-CUR",
+    "description": "Courier service per parcel",
+    "qty": 3,
+    "unit_price": 14.19,
+    "contract_price": 14.27
+   }
+  ],
+  "tax": 212.69,
+  "discount": 0.0,
+  "billed_total": 2339.58,
+  "note": "Client dinner within $75 per person policy cap, PO PO-520535",
+  "pdf_producer": "Chrome Skia/PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9949851731092288,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ },
+ {
+  "doc_id": "D009899",
+  "doc_type": "T&E",
+  "vendor_id": "V0197",
+  "vendor_name": "Cobalt United Partners Corp",
+  "vendor_tax_id": "29-1463793",
+  "vendor_iban": "US66BANK293004560329",
+  "vendor_address": "5989 Elm St, Unit 155",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-69471",
+  "date": "2026-11-22",
+  "po_number": "PO-518224",
+  "line_items": [
+   {
+    "item_code": "TR-FLT",
+    "description": "Business flight economy",
+    "qty": 2,
+    "unit_price": 365.62,
+    "contract_price": 355.86
+   },
+   {
+    "item_code": "LG-FRT",
+    "description": "Freight and logistics per pallet",
+    "qty": 2,
+    "unit_price": 92.4,
+    "contract_price": 93.05
+   },
+   {
+    "item_code": "IT-MON",
+    "description": "Monitor 27in",
+    "qty": 2,
+    "unit_price": 325.45,
+    "contract_price": 307.49
+   },
+   {
+    "item_code": "TR-FLT",
+    "description": "Business flight economy",
+    "qty": 1,
+    "unit_price": 366.0,
+    "contract_price": 355.86
+   },
+   {
+    "item_code": "PR-LEG",
+    "description": "Legal advisory hourly",
+    "qty": 2,
+    "unit_price": 200.83,
+    "contract_price": 199.41
+   }
+  ],
+  "tax": 116.73,
+  "discount": 0.0,
+  "billed_total": 2451.33,
+  "note": "Rush surcharge 25 percent verbal approval from director",
+  "pdf_producer": "Zoho Invoice",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9411915282451835,
+  "label": 1,
+  "fraud_type": "F5",
+  "leakage_usd": 735.4
+ },
+ {
+  "doc_id": "D009693",
+  "doc_type": "Invoice",
+  "vendor_id": "V0060",
+  "vendor_name": "Orion Allied Supplies Inc",
+  "vendor_tax_id": "66-6619259",
+  "vendor_iban": "US64BANK658829565736",
+  "vendor_address": "4763 Church St, Unit 166",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-57067",
+  "date": "2026-12-21",
+  "po_number": "PO-871449",
+  "line_items": [
+   {
+    "item_code": "PR-LEG",
+    "description": "Legal advisory hourly",
+    "qty": 1,
+    "unit_price": 286.98,
+    "contract_price": 204.19
+   },
+   {
+    "item_code": "MF-PKG",
+    "description": "Packaging cartons per 100",
+    "qty": 1,
+    "unit_price": 87.58,
+    "contract_price": 62.31
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 14,
+    "unit_price": 24.99,
+    "contract_price": 17.78
+   },
+   {
+    "item_code": "FA-SEC",
+    "description": "Security guard service hourly",
+    "qty": 4,
+    "unit_price": 24.99,
+    "contract_price": 17.78
+   }
+  ],
+  "tax": 41.22,
+  "discount": 0.0,
+  "billed_total": 865.6,
+  "note": "Delivered per PO schedule",
+  "pdf_producer": "Zoho Invoice",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9928722914405353,
+  "label": 1,
+  "fraud_type": "F3",
+  "leakage_usd": 259.68
+ },
+ {
+  "doc_id": "D009188",
+  "doc_type": "T&E",
+  "vendor_id": "V0024",
+  "vendor_name": "Blue National Solutions LLC",
+  "vendor_tax_id": "73-2946423",
+  "vendor_iban": "US23BANK683557916682",
+  "vendor_address": "8603 Lake St, Unit 168",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-68093",
+  "date": "2026-12-24",
+  "po_number": "PO-118409",
+  "line_items": [
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 20,
+    "unit_price": 6.44,
+    "contract_price": 6.59
+   },
+   {
+    "item_code": "IT-MON",
+    "description": "Monitor 27in",
+    "qty": 1,
+    "unit_price": 242.2,
+    "contract_price": 235.24
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 4,
+    "unit_price": 6.79,
+    "contract_price": 6.59
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 10,
+    "unit_price": 6.77,
+    "contract_price": 6.59
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 32,
+    "unit_price": 2.07,
+    "contract_price": 2.09
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 32,
+    "unit_price": 2.1,
+    "contract_price": 2.09
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 22,
+    "unit_price": 2.14,
+    "contract_price": 2.09
+   },
+   {
+    "item_code": "PR-AUD",
+    "description": "Audit assurance hourly",
+    "qty": 3,
+    "unit_price": 149.0,
+    "contract_price": 153.72
+   },
+   {
+    "item_code": "MK-PRT",
+    "description": "Marketing print collateral batch",
+    "qty": 1,
+    "unit_price": 385.23,
+    "contract_price": 378.94
+   },
+   {
+    "item_code": "PR-AUD",
+    "description": "Audit assurance hourly",
+    "qty": 1,
+    "unit_price": 148.56,
+    "contract_price": 153.72
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 18,
+    "unit_price": 2.18,
+    "contract_price": 2.09
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 23,
+    "unit_price": 2.03,
+    "contract_price": 2.09
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 23,
+    "unit_price": 2.04,
+    "contract_price": 2.09
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 13,
+    "unit_price": 2.19,
+    "contract_price": 2.09
+   },
+   {
+    "item_code": "OF-PAP",
+    "description": "Office paper A4 ream",
+    "qty": 2,
+    "unit_price": 6.76,
+    "contract_price": 6.59
+   },
+   {
+    "item_code": "MF-RAW",
+    "description": "Raw material steel per kg",
+    "qty": 55,
+    "unit_price": 2.19,
+    "contract_price": 2.09
+   }
+  ],
+  "tax": 192.25,
+  "discount": 0.0,
+  "billed_total": 2114.71,
+  "note": "Standard monthly service per MSA",
+  "pdf_producer": "Chrome Skia/PDF",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.9615705595569469,
+  "label": 0,
+  "fraud_type": "",
+  "leakage_usd": 0.0
+ }
+]

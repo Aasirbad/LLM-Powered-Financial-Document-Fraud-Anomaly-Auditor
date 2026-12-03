@@ -1,0 +1,135 @@
+{
+  "corpus": {
+    "n_docs": 10000,
+    "n_honest": 9400,
+    "n_fraud": 600,
+    "fraud_rate": 0.06,
+    "n_lines": 135879,
+    "honest_spend": 22251706.83,
+    "fraud_spend": 2091018.47,
+    "total_spend": 24342725.3,
+    "avg_honest": 2367.202854255319,
+    "avg_fraud": 3485.0307833333336,
+    "direct_leakage": 627305.51,
+    "doc_types": {
+      "Invoice": 5123,
+      "PO": 2324,
+      "T&E": 1554,
+      "Statement": 999
+    },
+    "fraud_types": {
+      "F1": 150,
+      "F2": 120,
+      "F3": 110,
+      "F4": 85,
+      "F5": 75,
+      "F6": 60
+    }
+  },
+  "benford": {
+    "honest_mad": 0.005317725635102289,
+    "honest_chi2": 24.331948417354596,
+    "fraud_mad": 0.036639817876002304,
+    "fraud_chi2": 103.9045259552834
+  },
+  "benchmark": {
+    "Legacy ERP Rules": {
+      "TP": 80,
+      "FP": 242,
+      "TN": 1638,
+      "FN": 40,
+      "accuracy": 0.859,
+      "precision": 0.2484472049689441,
+      "recall": 0.6666666666666666,
+      "FPR": 0.12872340425531914,
+      "F1": 0.36199095022624433,
+      "AUC": 0.7854831560283688
+    },
+    "TF-IDF + RF": {
+      "TP": 62,
+      "FP": 5,
+      "TN": 1875,
+      "FN": 58,
+      "accuracy": 0.9685,
+      "precision": 0.9253731343283582,
+      "recall": 0.5166666666666667,
+      "FPR": 0.0026595744680851063,
+      "F1": 0.6631016042780749,
+      "AUC": 0.8896653368794327
+    },
+    "Zero-Shot LLM": {
+      "TP": 67,
+      "FP": 357,
+      "TN": 1523,
+      "FN": 53,
+      "accuracy": 0.795,
+      "precision": 0.1580188679245283,
+      "recall": 0.5583333333333333,
+      "FPR": 0.1898936170212766,
+      "F1": 0.24632352941176472,
+      "AUC": 0.6958621453900709
+    },
+    "Standalone RAG-LLM": {
+      "TP": 60,
+      "FP": 85,
+      "TN": 1795,
+      "FN": 60,
+      "accuracy": 0.9275,
+      "precision": 0.41379310344827586,
+      "recall": 0.5,
+      "FPR": 0.04521276595744681,
+      "F1": 0.4528301886792453,
+      "AUC": 0.6498049645390072
+    },
+    "Hybrid Auditor": {
+      "TP": 101,
+      "FP": 3,
+      "TN": 1877,
+      "FN": 19,
+      "accuracy": 0.989,
+      "precision": 0.9711538461538461,
+      "recall": 0.8416666666666667,
+      "FPR": 0.0015957446808510637,
+      "F1": 0.9017857142857143,
+      "AUC": 0.974771719858156
+    }
+  },
+  "roi": {
+    "flagged_docs": 520.0,
+    "fraud_prevented_docs": 505.0,
+    "false_escalations": 15.0,
+    "review_cost": 23400.0,
+    "wasted_review_cost": 675.0,
+    "inference_cost": 1800.0,
+    "cloud_cost": 14400.0,
+    "setup_cost": 65000.0,
+    "year1_cost": 104600.0,
+    "leakage_prevented": 527982.1375833333,
+    "year1_net_savings": 423382.1375833333,
+    "year1_roi_pct": 404.7630378425749,
+    "payback_months": 2.377353153925377,
+    "year2_net_savings": 482982.1375833333,
+    "auto_clear_pct": 94.8
+  },
+  "roi_legacy_erp": {
+    "flagged_docs": 1610.0,
+    "fraud_prevented_docs": 400.0,
+    "false_escalations": 1210.0,
+    "review_cost": 72450.0,
+    "wasted_review_cost": 54450.0,
+    "inference_cost": 1800.0,
+    "cloud_cost": 14400.0,
+    "setup_cost": 65000.0,
+    "year1_cost": 153650.0,
+    "leakage_prevented": 418203.67333333334,
+    "year1_net_savings": 264553.67333333334,
+    "year1_roi_pct": 172.1794164226055,
+    "payback_months": 4.408856539455552,
+    "year2_net_savings": 373203.67333333334,
+    "auto_clear_pct": 83.89999999999999
+  },
+  "threshold": 0.6799999999999998,
+  "llm_backend": "simulated",
+  "avg_leakage_per_fraud_doc": 1045.5091833333333,
+  "scale_factor": 5.0
+}

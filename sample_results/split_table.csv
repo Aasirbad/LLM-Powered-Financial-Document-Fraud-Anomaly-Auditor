@@ -1,0 +1,4 @@
+partition,docs,honest,fraud,prevalence
+train,7000,6580,420,6.00%
+val,1000,940,60,6.00%
+test,2000,1880,120,6.00%

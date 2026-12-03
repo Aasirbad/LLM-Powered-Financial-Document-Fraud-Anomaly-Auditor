@@ -1,0 +1,7 @@
+ID,typology,test_cases,detected,missed,recall
+F1,Duplicate / Split Invoicing,30,27,3,0.9
+F2,Phantom Vendor / Shell Entity,24,24,0,1.0
+F3,Arithmetic & Price Inflation,22,21,1,0.9545454545454546
+F4,PDF Metadata & Tampering,17,9,8,0.5294117647058824
+F5,Policy Semantic Violations,15,12,3,0.8
+F6,Benford / Round Fabrication,12,8,4,0.6666666666666666

@@ -1,0 +1,33 @@
+[
+ {
+  "doc_id": "MY-001",
+  "doc_type": "Invoice",
+  "vendor_id": "V0001",
+  "vendor_name": "Test Vendor LLC",
+  "vendor_tax_id": "12-3456789",
+  "vendor_iban": "US00BANK123456789012",
+  "vendor_address": "10 Oak St, Unit 5",
+  "vendor_iban_verified": true,
+  "vendor_in_registry": true,
+  "invoice_number": "INV-2026-12345",
+  "date": "2026-12-01",
+  "po_number": "PO-100200",
+  "line_items": [
+   {
+    "item_code": "IT-LIC",
+    "description": "Software license annual seat",
+    "qty": 10,
+    "unit_price": 180.0,
+    "contract_price": 178.0
+   }
+  ],
+  "tax": 144.0,
+  "discount": 0.0,
+  "billed_total": 1944.0,
+  "note": "Per approved purchase order",
+  "pdf_producer": "SAP Crystal Reports",
+  "font_mismatch": false,
+  "mask_overlay": false,
+  "ocr_confidence": 0.97
+ }
+]
